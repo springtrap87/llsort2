@@ -1,0 +1,23 @@
+
+<h1>Linked List Sorting</h1>
+
+<input
+  type="text"
+  [(ngModel)]="numbers"
+  placeholder="Enter numbers separated by commas"
+>
+
+<h3>Input Numbers</h3>
+<p>{{ numberArray.join(', ') }}</p>
+
+
+<h3>Natural Runs</h3>
+
+@for (run of runs; track $index) {
+  <p>{{ run.join(', ') }}</p>
+}
+
+<button (click)="sendRuns()">Send to Python</button>
+
+<h3>Sorted Result</h3>
+<p>{{ sortedNumbers().join(', ') }}</p>
